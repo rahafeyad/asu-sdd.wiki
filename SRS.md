@@ -4,6 +4,9 @@
 
 Gone are the days of having to visit a physical store to browse for your favorite books. Now, with just a few clicks, you can explore a vast collection of books from the comfort of your own home. Online bookstores offer convenience, variety, and personalized recommendations, making it easier than ever to find your next great read. Whether you're into bestsellers, classics, or niche genres, there's something for everyone in the digital shelves of an online bookstore. So, grab your device, settle in, and let the adventure begin.
 
+# context digram:
+
+
 # Functional Requirements:
 1. Users shall be able to create accounts, providing necessary information such as name, email, and password.
 2. The system shall authenticate users during login to ensure security and access control.

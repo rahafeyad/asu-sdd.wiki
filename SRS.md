@@ -5,6 +5,9 @@
 Gone are the days of having to visit a physical store to browse for your favorite books. Now, with just a few clicks, you can explore a vast collection of books from the comfort of your own home. Online bookstores offer convenience, variety, and personalized recommendations, making it easier than ever to find your next great read. Whether you're into bestsellers, classics, or niche genres, there's something for everyone in the digital shelves of an online bookstore. So, grab your device, settle in, and let the adventure begin.
 
 # context digram:
+![](https://github.com/rahafeyad/asu-sdd/blob/main/Screenshot%202024-04-15%20191650.png?raw=true)
+
+#use case:
 
 
 # Functional Requirements:

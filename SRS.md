@@ -1,4 +1,12 @@
-
+# Trable of content:
+1. [Introduction](#Introduction)
+2. [Context digram](#Context-digram)
+3. [Use case](#Use-case)
+4. [Functional Requirements](#Functional-Requirements)
+5. [Quality Attributes](#Quality-Attributes)
+6. [Constraints](#Constraints)
+7. [Actors/ Roles](#Actors-/-Roles)
+8. [Assumptions](#Assumptions)
 
 # Introduction:
 
@@ -11,6 +19,7 @@ Gone are the days of having to visit a physical store to browse for your favorit
 ![](https://raw.githubusercontent.com/rahafeyad/asu-sdd/6f060b51ec64efbe4c3d75da5a5f99655c912d34/Screenshot%202024-04-15%20193840.png)
 
 # Use case specification:
+![](https://github.com/rahafeyad/asu-sdd/blob/main/Screenshot%202024-04-15%20200803.png?raw=true)
 
 
 # Functional Requirements:

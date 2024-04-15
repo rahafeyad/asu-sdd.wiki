@@ -10,6 +10,9 @@ Gone are the days of having to visit a physical store to browse for your favorit
 # Use case:
 ![](https://raw.githubusercontent.com/rahafeyad/asu-sdd/6f060b51ec64efbe4c3d75da5a5f99655c912d34/Screenshot%202024-04-15%20193840.png)
 
+# Use case specification:
+
+
 # Functional Requirements:
 1. Users shall be able to create accounts, providing necessary information such as name, email, and password.
 2. The system shall authenticate users during login to ensure security and access control.
